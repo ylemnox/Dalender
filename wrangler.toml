@@ -1,0 +1,16 @@
+name = "sprout-worker"
+main = "server/worker/index.js"
+compatibility_date = "2024-11-01"
+compatibility_flags = ["nodejs_compat"]
+
+[vars]
+APP_BASE_URL = "https://sprout-worker.sprout-demo.workers.dev"
+AI_PROVIDER = "groq"
+OPENAI_MODEL = "gpt-4o-mini"
+GROQ_MODEL = "llama-3.1-8b-instant"
+FIREBASE_PROJECT_ID = "sprout1-f335a"
+
+[[d1_databases]]
+binding = "DB"
+database_name = "sprout_db"
+database_id = "fd722cbe-4ed4-43f9-9448-90d94ff7f942"
